@@ -1,12 +1,12 @@
 {
   "name": "lumera",
-  "version": "0.1.0",
+  "version": "1.0.0",
   "private": true,
   "description": "Lumera — Ilhas Partidas",
   "scripts": {
     "build": "node build.cjs",
-    "test": "node test.cjs",
-    "simulate": "node simulate.cjs"
+    "test": "node test.cjs && node passives.test.cjs",
+    "simulate": "node simulate.cjs && node hybrids.cjs"
   },
   "devDependencies": {
     "sharp": "0.35.6"

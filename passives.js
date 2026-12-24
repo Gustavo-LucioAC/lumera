@@ -1,0 +1,77 @@
+// Entries follow the stable card IDs. The third field describes the extra hybrid tier.
+const passiveList = [
+  // Fogo
+  ['Rastro de fogo','Ao cair, causa 1 de dano ao líder inimigo.'],
+  ['Pavio curto','Causa +1 de dano a alvos com Brasa.'],
+  ['Arco em chamas','Causa +1 de dano ao atingir a retaguarda.'],
+  ['Metal ardente','Na frente, devolve 1 de dano ao líder rival ao sofrer um ataque.'],
+  ['Incêndio','Ao marcar uma unidade, também aplica Brasa à primeira outra inimiga sem marca.'],
+  ['Sangue quente','Recebe +1 de ataque enquanto estiver ferida.'],
+  ['Renascer','Na primeira vez que cair, volta ao mesmo espaço com 2 de vida, sem marca e em repouso.'],
+  ['Sol poente','Ao abater uma unidade, causa 2 de dano ao líder rival.'],
+  // Água
+  ['Orvalho','Ao cair, recupera 1 PV do seu líder.'],
+  ['Carapaça','Reduz em 1 o primeiro dano que sofrer enquanto estiver em campo.'],
+  ['Canto das marés','Ao atingir uma unidade, recupera 1 PV do seu líder.'],
+  ['Mergulho','No início do seu turno, recupera 1 de vida se estiver na frente.'],
+  ['Presságio','Ao marcar um alvo, recupera 1 de energia, até o limite do turno.'],
+  ['Faro de sangue','Causa +2 de dano a unidades feridas.'],
+  ['Tentáculos','Ao entrar, aplica Umidade a todas as inimigas sem marca na frente.'],
+  ['Maré alta','Ao atacar uma unidade, recupera até 2 de vida para cada outra unidade aliada.'],
+  // Terra
+  ['Brotar','No início do seu turno, ganha +1 de ataque permanente, até duas vezes.'],
+  ['Toca','Ao ir para a frente, ganha +1 de vida permanente.'],
+  ['Mira firme','Causa +1 de dano a unidades da frente.'],
+  ['Granito','Na frente, reduz em 1 o dano de feitiços.'],
+  ['Ervas medicinais','No início do seu turno, cura 1 de vida da primeira outra aliada ferida.'],
+  ['Instinto','Recebe +1 de ataque se for a única unidade aliada na frente.'],
+  ['Muralha','Na frente, reduz em 1 o dano de ataques, até um mínimo de 1.'],
+  ['Raízes profundas','Ao entrar, concede +1 de vida permanente às outras aliadas da frente.'],
+  // Vento
+  ['Voo baixo','Pode atacar da retaguarda, mas sem atingir a retaguarda rival.'],
+  ['Pólen','Ao mudar de linha, remove sua marca e recupera até 2 de vida.'],
+  ['Voo rasante','Recebe +1 de ataque na frente.'],
+  ['Escudo alado','Na retaguarda, reduz em 2 o dano de ataques.'],
+  ['Vento a favor','Ao abater uma unidade, compra 1 carta se houver cartas no deck.'],
+  ['Investida','Recebe +1 de ataque até o fim do turno em que muda de linha.'],
+  ['Asas abertas','Com um terreno aliado de Vento, pode atacar de qualquer linha e atingir a retaguarda.'],
+  ['Olho do furacão','Causa +2 de dano a unidades com Alcance.'],
+  // Feitiços
+  ['Faísca','Causa +1 de dano se houver um terreno de Fogo aliado.'],
+  ['Combustão','Ao abater o alvo, causa 2 de dano ao líder inimigo.'],
+  ['Lâmina viva','Se a unidade tiver Fogo, concede mais +1 de ataque permanente.'],
+  ['Chuva de brasas','Também aplica Brasa a cada sobrevivente que não sofreu reação.'],
+  ['Espuma','Se o alvo sobreviver, recupera 2 PV do seu líder.'],
+  ['Correnteza','Causa +1 de dano a alvos com Umidade.'],
+  ['Antídoto','Remove todas as marcas das suas unidades.'],
+  ['Refluxo','Recupera 1 PV do seu líder por unidade inimiga atingida.'],
+  ['Pedra afiada','Causa +1 de dano se o alvo estiver com a vida cheia.'],
+  ['Espinhos','Causa +2 de dano a unidades com Ímpeto.'],
+  ['Fortificação','Se a unidade estiver na frente, concede mais +2 de vida permanente.'],
+  ['Abalo','Causa +1 de dano à linha de frente.'],
+  ['Rajada','Causa +1 de dano se o alvo estiver na retaguarda.'],
+  ['Turbulência','Causa +1 de dano a unidades com Alcance.'],
+  ['Leveza','Se você já moveu uma unidade neste turno, libera outro movimento.'],
+  ['Descarga','Causa +1 de dano a unidades marcadas.'],
+  // Terrenos
+  ['Fagulhas','O primeiro crítico que você causa a cada turno tira 1 PV do líder rival.'],
+  ['Nascente','No início do seu turno, recupera 1 PV do seu líder se houver uma unidade de Água aliada.'],
+  ['Semente','A primeira unidade de Terra que você invoca em cada turno ganha +1 de vida.'],
+  ['Ventos altos','Ao mover uma unidade de Vento, recupera 1 de energia, até o limite do turno.'],
+  ['Lava viva','Sua primeira unidade de Fogo com desconto por turno ganha +1 de ataque naquele turno.'],
+  ['Abrigo de coral','Sua primeira unidade de Água com desconto por turno ganha +1 de vida.'],
+  ['Cristais','Ao ciclar uma carta de Terra, recupera 2 PV do seu líder.'],
+  ['Brisa fresca','Ao ciclar uma carta de Vento, recupera 1 de energia, até o limite do turno.'],
+  // Neutras
+  ['Engrenagem','Recebe +1 de ataque enquanto você controlar um terreno.'],
+  ['Emboscada','Causa +1 de dano a qualquer unidade marcada.'],
+  ['Vigília','Ao ciclar uma carta, ganha +1 de ataque até o fim do turno.'],
+  ['Bênção','No início do seu turno, recupera 1 PV do seu líder.'],
+  // Híbridas
+  ['Choque térmico','Ao entrar, aplica Umidade a todas as inimigas sem marca. Seus ataques ativam reação com qualquer marca, inclusive de Água ou Fogo.','Ganha Ímpeto e +1 de vida.'],
+  ['Bastião anfíbio','Se entrar na frente, ganha Ímpeto. A cada turno, reduz em 2 o primeiro dano que receber e recupera 2 PV do seu líder, mesmo se bloquear todo o golpe.','Entra com +2 de vida e remove as marcas de todas as aliadas.'],
+  ['Copa viva','Tem Alcance. Cada outra unidade invocada sob sua proteção ganha +1 de vida permanente.','Ao entrar, concede +1 de ataque e +1 de vida permanentes a todas as outras aliadas.'],
+  ['Caçada dupla','Ao abater uma unidade, pode atacar de novo, uma vez por turno.','Ganha Alcance e causa 1 de dano ao líder rival por unidade abatida.']
+];
+if(typeof module!=='undefined')module.exports=passiveList;
+

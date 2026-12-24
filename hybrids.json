@@ -1,0 +1,74 @@
+[
+  {
+    "mode": "Blitz",
+    "hybrid": "Vapor",
+    "gamesPerCase": 400,
+    "without": 194,
+    "with": 215,
+    "played": 336,
+    "dual": 170
+  },
+  {
+    "mode": "Blitz",
+    "hybrid": "Cavaleiro Rã",
+    "gamesPerCase": 400,
+    "without": 182,
+    "with": 234,
+    "played": 339,
+    "dual": 154
+  },
+  {
+    "mode": "Blitz",
+    "hybrid": "Dríade",
+    "gamesPerCase": 400,
+    "without": 183,
+    "with": 231,
+    "played": 338,
+    "dual": 214
+  },
+  {
+    "mode": "Blitz",
+    "hybrid": "Harpia",
+    "gamesPerCase": 400,
+    "without": 172,
+    "with": 212,
+    "played": 333,
+    "dual": 142
+  },
+  {
+    "mode": "Padrão",
+    "hybrid": "Vapor",
+    "gamesPerCase": 400,
+    "without": 158,
+    "with": 185,
+    "played": 328,
+    "dual": 151
+  },
+  {
+    "mode": "Padrão",
+    "hybrid": "Cavaleiro Rã",
+    "gamesPerCase": 400,
+    "without": 161,
+    "with": 183,
+    "played": 306,
+    "dual": 162
+  },
+  {
+    "mode": "Padrão",
+    "hybrid": "Dríade",
+    "gamesPerCase": 400,
+    "without": 169,
+    "with": 226,
+    "played": 338,
+    "dual": 195
+  },
+  {
+    "mode": "Padrão",
+    "hybrid": "Harpia",
+    "gamesPerCase": 400,
+    "without": 176,
+    "with": 206,
+    "played": 321,
+    "dual": 154
+  }
+]

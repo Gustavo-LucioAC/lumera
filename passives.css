@@ -1,0 +1,30 @@
+.passiveBox,.fusionBox,.effectNotes{margin-top:14px;padding:13px 15px;border:1px solid #595174;border-left:3px solid #ffd47b;background:#18132ead;text-align:left}
+.passiveBox b,.effectNotes b,.effectNotes summary,.effectStrip b{color:var(--gold)}
+.passiveBox p,.fusionBox p,.effectNotes p{margin-top:6px;font-size:14px}
+.fusionBox{border-color:#72609a;border-left-color:#ceaeff}
+.fusionBox b,.fusionStatus{color:#dfc4ff}
+.fusionBox.lit{background:#342654;border-color:#cfafff}
+.fusionBox small{display:block;margin-top:7px;line-height:1.45}
+.effectNotes summary{cursor:pointer;font-weight:bold}
+.effectNotes p{border-top:1px solid #4d4464;padding-top:7px}
+.effectNotes b{margin-right:5px}
+.effectNotes{max-width:680px;margin:12px auto}
+.effectStrip{display:flex;align-items:center;justify-content:center;gap:10px;border-block:1px solid #6c5479;background:#2f2545;color:#fcf6ff;font-size:13px;line-height:1.4;width:100%;padding:8px 4%}
+.effectStrip span{max-width:635px;text-align:left}
+.effectStrip em,.effectStrip b,.effectStrip strong{white-space:nowrap;font-style:normal}
+.effectStrip em{color:#a6dbff}
+.tryRow .art{width:44px}.tryRow span:nth-child(2){text-align:left;margin-right:auto}.tryRow small{display:block;margin-top:5px}
+.trainingBtn{font-size:15px;display:flex;align-items:center;justify-content:center;gap:10px;color:#ecd2ff;padding:11px;margin-top:12px;width:100%;border:1px solid #8268af;background:#3a2e59;font-weight:bold}
+.card .talent{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:11px;font-weight:bold;color:#ffe39d;border-top:1px solid #ffffff20;padding:5px 1px 2px;margin-top:5px}
+.grid .card .copies{bottom:88px}
+.card.hybrid{border-color:#dcacff;background:linear-gradient(140deg,#55367a,#272044 78%)}.card.hybrid .talent{color:#dfbeff}
+.card.hybrid .rar{top:auto;bottom:0}
+.card.hybrid.charged{border-color:#ffdb88;box-shadow:0 0 12px #d489ff}
+.hand .talent{display:none}.hand .charged .talent{display:block}
+.slot .dual{color:#fff6b4;text-shadow:0 0 5px #f287ff;background:#402752e6}
+.slot .mark{z-index:1}.card.dim:hover{opacity:.9}
+.detail .card{align-self:center}.detail h2{overflow-wrap:anywhere}
+.latest{line-height:1.3}
+@media(max-width:800px){.effectStrip{flex-wrap:wrap;gap:4px 8px;padding:5px 8px;font-size:12px}.effectStrip span{order:4;flex-basis:100%;text-align:center}.effectStrip b,.effectStrip strong{white-space:normal}.effectNotes p{font-size:13px}.card .talent{font-size:10.5px}}
+@media(max-width:420px){.detail{flex-wrap:wrap;justify-content:center}.detail>div{text-align:center}.effectStrip span{display:none}.effectStrip em{margin-left:auto}.tryRow{padding:8px}.tryRow .art{width:32px}}
+
