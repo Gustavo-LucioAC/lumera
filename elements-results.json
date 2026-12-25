@@ -1,0 +1,86 @@
+[
+  {
+    "mode": "Blitz",
+    "deck": "Fogo",
+    "games": 600,
+    "wins": 332,
+    "rounds": 5053
+  },
+  {
+    "mode": "Blitz",
+    "deck": "Água",
+    "games": 600,
+    "wins": 276,
+    "rounds": 5297
+  },
+  {
+    "mode": "Blitz",
+    "deck": "Terra",
+    "games": 600,
+    "wins": 302,
+    "rounds": 5253
+  },
+  {
+    "mode": "Blitz",
+    "deck": "Vento",
+    "games": 600,
+    "wins": 253,
+    "rounds": 5086
+  },
+  {
+    "mode": "Blitz",
+    "deck": "Gelo",
+    "games": 600,
+    "wins": 337,
+    "rounds": 5399
+  },
+  {
+    "mode": "Blitz",
+    "deck": "Magma",
+    "games": 600,
+    "wins": 299,
+    "rounds": 5120
+  },
+  {
+    "mode": "Padrão",
+    "deck": "Fogo",
+    "games": 600,
+    "wins": 341,
+    "rounds": 6065
+  },
+  {
+    "mode": "Padrão",
+    "deck": "Água",
+    "games": 600,
+    "wins": 295,
+    "rounds": 6204
+  },
+  {
+    "mode": "Padrão",
+    "deck": "Terra",
+    "games": 600,
+    "wins": 327,
+    "rounds": 6309
+  },
+  {
+    "mode": "Padrão",
+    "deck": "Vento",
+    "games": 600,
+    "wins": 288,
+    "rounds": 5953
+  },
+  {
+    "mode": "Padrão",
+    "deck": "Gelo",
+    "games": 600,
+    "wins": 312,
+    "rounds": 6408
+  },
+  {
+    "mode": "Padrão",
+    "deck": "Magma",
+    "games": 600,
+    "wins": 282,
+    "rounds": 6054
+  }
+]

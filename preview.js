@@ -13,7 +13,7 @@ function prepareTraining(pl,id){
 function trainingMenu(){
   modal('<div class="eyebrow gold">Treino livre</div><h2>Escolha uma híbrida</h2>'+
     '<p>Você recebe um deck temporário e começa com a híbrida e duas cartas para ativar a Confluência. O treino não gasta cartas nem rende moedas.</p>'+
-    cards.slice(60).map(c=>btn(art(c.id)+'<span><b>'+c.name+'</b><small>'+c.passive+'</small></span>'+icon(c.el)+icon(c.alt),'previewTraining('+c.id+')','choice tryRow')).join(''),'manual')
+    cards.filter(c=>c.fusion).map(c=>btn(art(c.id)+'<span><b>'+c.name+'</b><small>'+c.passive+'</small></span>'+icon(c.el)+icon(c.alt),'previewTraining('+c.id+')','choice tryRow')).join(''),'manual')
 }
 function previewTraining(id){
   const c=cards[id];
@@ -29,7 +29,7 @@ function passiveLabel(c){
 function passiveBox(c,stage=null){
   const fusion=c.fusion?'<section class="fusionBox '+(stage===2?'lit':'')+'"><b>'+icon(c.el,17)+icon(c.alt,17)+' Confluência'+
      (stage==null?'':stage===2?' ativa':stage===1?' inativa':' bloqueada')+'</b><p>'+c.fusion+'</p>'+
-     '<small>Exige '+elements[c.el]+' e '+elements[c.alt]+' antes da invocação. O bônus permanece se um dos elementos sair.</small></section>':'';
+     '<small>Exige '+elements[c.el]+' e '+elements[c.alt]+(c.origin?' ou uma unidade e um terreno de '+elements[c.origin]:'')+' antes da invocação. O bônus permanece se um dos elementos sair.</small></section>':'';
   return '<section class="passiveBox"><b>✦ '+c.passive+'</b><p>'+c.effect+'</p></section>'+fusion
 }
 function inspectSelection(){

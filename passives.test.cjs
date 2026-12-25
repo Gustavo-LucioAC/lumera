@@ -87,17 +87,42 @@ const testCases=[
    g.next();eq(a.hp,33);g.next();g.attack(0,0);eq(u.hp,4);eq(a.hp,35)},
  ()=>{let x=unit(a,16);a.land=51;let u=play(62,3);assert(g.ranged(a,u));eq(x.hp,3);eq(x.buff,1);eq(play(0,1).hp,2)},
  ()=>{unit(a,24);a.land=48;unit(b,56,3);unit(b,56,4);let u=play(63,3);assert(g.attack(3,3));assert(u.ready);assert(g.attack(3,4));assert(!u.ready);eq(b.hp,28);assert(!g.attack(3,-1))}
+,
+ ()=>{let x=unit(b,2);play(64,0);eq(x.mark,5)},
+ ()=>{unit(b,65);play(33,0);eq(b.hp,30)},
+ ()=>eq(shoot(66,56,{mark:5}).extra,2),
+ ()=>{eq(shoot(56,67).blocked,1);eq(shoot(56,67,{hp:13}).blocked,0)},
+ ()=>{let x=unit(a,64,0,{mark:3});a.land=75;let y=unit(b,56);const u=play(68,1);assert(u.dual);eq(x.mark,null);eq(x.hp,3);eq(u.hp,6);eq(y.mark,5)},
+ ()=>{const x=unit(a,69,0,{hp:1});unit(b,56);g.attack(0,0);eq(x.hp,4)},
+ ()=>{let x=unit(a,67,0,{hp:2});unit(a,70,1);g.start();eq(x.hp,3)},
+ ()=>{unit(a,71);unit(b,56);let y=unit(b,56,1);g.attack(0,0);eq(y.mark,5)},
+ ()=>{let x=unit(b,56),y=unit(b,56,1);play(72,0);eq(x.mark,5);eq(y.mark,5)},
+ ()=>eq(shoot(73,56,{mark:5}).extra,2),
+ ()=>{let x=unit(b,56);play(74);eq(x.mark,5)},
+ ()=>{let x=unit(a,67,0,{hp:2});play(75);g.start();eq(x.hp,4)},
+ ()=>{let x=unit(a,56);unit(b,76);g.attack(0,0);eq(x.mark,6)},
+ ()=>{unit(a,58);const x=unit(b,77);g.attack(0,0);eq(x.buff,1)},
+ ()=>eq(shoot(78,56,{hp:14}).extra,1),
+ ()=>eq(g.atk(a,unit(a,79,0,{hp:3})),4),
+ ()=>{unit(a,76);a.land=87;let y=unit(b,56,4);const u=play(80,1);assert(u.dual);eq(u.hp,4);eq(u.buff,1);eq(b.hp,28);eq(y.mark,6)},
+ ()=>{let x=unit(a,81);unit(b,56);g.attack(0,0);eq(x.hp,5);eq(x.buff,1)},
+ ()=>{let x=unit(a,79);play(82,1);eq(x.buff,1)},
+ ()=>{unit(a,83);unit(b,56);g.attack(0,0);eq(b.hp,27)},
+ ()=>eq(shoot(84,56).extra,1),
+ ()=>{unit(b,56);play(85,0);eq(a.mana,9)},
+ ()=>eq(shoot(86,56,{hp:14}).extra,1),
+ ()=>{a.land=87;for(let j=0;j<2;j++){unit(b,56,j,{mark:3});play(84,j)}eq(b.hp,29)}
 ];
-eq(testCases.length,64);eq(new Set(cards.map(c=>c.passive)).size,64);
+eq(testCases.length,88);eq(new Set(cards.map(c=>c.passive)).size,88);
 testCases.forEach((test,i)=>{try{reset();test()}catch(err){console.error(i,cards[i].name);throw err}});
-for(const c of cards.slice(60)){
+for(const c of cards.filter(c=>c.fusion)){
   reset();a.hand=[c.id];assert(!g.play(0,0));eq(a.mana,10);
   a.land=48+c.el;const u=play(c.id,3);assert(!u.dual);assert(!u.ready||c.id===63);
   unit(a,c.alt*8);assert(!u.dual);
   reset();a.land=48+c.alt;unit(a,c.el*8);let x=play(c.id,1);assert(x.dual);a.land=null;a.field[0]=null;assert(x.dual)
 }
 reset();a.hp=1;unit(b,0);unit(a,56);g.attack(0,0);assert(g.state.over);eq(g.state.win,1);
-console.log('64 passivas, requisitos das híbridas, Confluência e dano letal OK');
+console.log('88 passivas, requisitos das híbridas, Confluência e dano letal OK');
 
 
 

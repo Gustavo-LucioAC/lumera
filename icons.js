@@ -29,6 +29,8 @@ land:'M0 14v-2h2v-2h1V8h2V6h1V4h2v2h1v2h2V6h2v3h1v2h2v3z',
 1:'M7 0h2v2h1v2h2v2h1v2h1v5h-2v2H4v-2H2V8h1V6h1V4h2V2h1z',
 2:'M1 12V8h2V6h2V4h3V3h4V2h3v5h-1v3h-2v2h-2v1H5v-2h2v-1h2V8h2V7H8v1H6v1H4v2H3v3H1z',
 3:'M0 5h8V3H7v1H5V2h1V1h4v1h1v4h-1v1H0z M2 8h10V7h1V6h-1V4h3v1h1v4h-1v1H2z M5 11h7v1h1v3H9v-2H5z',
+5:'M7 0h2v3l3-2v2L9 6v1h1l3-2v2h3v2h-3v2l-3-2H9v1l3 3v2l-3-2v3H7v-3l-3 2v-2l3-3V9H6l-3 2V9H0V7h3V5l3 2h1V6L4 3V1l3 2z',
+6:'M0 15l5-9h6l5 9H9l-1-5-2 5zM7 4V0h2v4zM4 5L1 2h3l2 3zM10 5l2-3h3l-3 3z',
 4:'M7 0h2v3h2v2h2v2h3v2h-3v2h-2v2H9v3H7v-3H5v-2H3V9H0V7h3V5h2V3h2z'};
 function icon(k,size=20,color='currentColor'){
  let html='<path fill-rule="evenodd" d="'+paths[k]+'"/>';
