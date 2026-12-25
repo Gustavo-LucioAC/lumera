@@ -2,7 +2,7 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict');
 const html=fs.readFileSync('index.html','utf8'),script=html.split('<script>')[1].split('</script>')[0];
 const scenes=[...html.matchAll(/--realm(\d+):url\(data:image\/webp;base64,([^)]+)\)/g)];
-assert.equal(scenes.length,10);assert.equal(new Set(scenes.map(x=>x[2])).size,10);
+assert.equal(scenes.length,16);assert.equal(new Set(scenes.map(x=>x[2])).size,16);
 const nodes=new Map(),effects=[],transient=new Set();
 let reduced=false;
 function makeNode(key){
@@ -78,6 +78,6 @@ setup(0);game.me().hand=[75,87,1];choice(0,0);action(0,-1);assert.equal(game.me(
 reduce(true);choice(0,0);action(0,-1);assert.equal(game.me().land,87);assert.equal(effects.length,0);
 assert(app.innerHTML.includes('--realm87)'));assert(app.innerHTML.includes('--realm48)'));
 choice(0,0);action(0,1);assert(game.me().field[1]);assert.equal(effects.length,0);
-console.log('Mesa OK • '+cards.filter(c=>c.type==='Feitiço').length+' feitiços, 10 terrenos, entrada, movimento, ataque, IA e movimento reduzido')
+console.log('Mesa OK • '+cards.filter(c=>c.type==='Feitiço').length+' feitiços, 34 terrenos, entrada, movimento, ataque, IA e movimento reduzido')
 `,ctx)
 

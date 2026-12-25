@@ -1,0 +1,83 @@
+Lumera 2.0 • Rota dos Mitos
+Ilustrações originais criadas com a ferramenta de geração de imagens integrada. Os nove PNGs fazem parte dos fontes. O build.cjs recorta seis folhas de 48 cartas, seis ilhas e seis panoramas. Os pacotes usam uma grade de três colunas. Os cenários alternativos usam também espelhamento e variações de luz e cor em CSS.
+
+technology.png
+Create a single sprite atlas, a perfectly regular edge-to-edge rectangular grid of EXACTLY 8 columns and EXACTLY 6 rows of square tiles (48 different squares total). Overall LANDSCAPE 4:3 aspect ratio. Every row spans entire width with EIGHT equally sized tiles. No gutters, no frames, no text or numerals. This is a 16-bit JRPG elemental card game, vibrant professional hand-crafted pixel art with visible square pixels, bold silhouette, strong dark outlines, big readable heads and dramatic magical light. Each tile is a distinct full bleed illustration. Portraits should be closeups with face centered, fully clothed mythological fantasy characters, no nudity. No pixel art crossing tile boundaries. Each list below gives 8 subjects, exactly one per tile in order left to right.
+Rows 1-4 palette and power: cyan neon and brass mechanisms.
+Row 1: golden drone eye, steampunk owl, cyber archer, brass shield robot, bearded Greek inventor Daedalus, bronze giant Talos, Hephaestus with hammer, gigantic techno god mechanical face.
+Row 2: wire snake, young mechanic woman, laser lynx, tank beetle, Ariadne with golden thread, bronze Minotaur, man with mechanical wings, tower walking mech.
+Row 3: robot bee, guard bot, android sorceress, helmeted pilot, marble sculptor, many-eyed robot, Pandora carrying glowing box, fire and tech armored forge god.
+Row 4 spell icons and lands: laser beam, orange explosion, robotic gauntlet, green medkit, circuit storm, EMP vortex, cyber city, massive gear factory.
+Rows 5 and 6 change to crimson flames.
+Row 5: tiny candle lizard, fiery jackal, wizard red hood, fiery djinn, flame-haired smith goddess, three-headed dog, fire giant with sword, blazing golden heron.
+Row 6 spell icons and lands: fire arrow, fireball, blazing axe, potion, rain of fire, inferno spiral, flame shrine, desert pyramid.
+Remember 8 columns, 6 equal rows. No black margins, no lettering.
+
+time.png
+Create a single sprite atlas, a perfectly regular edge-to-edge rectangular grid of EXACTLY 8 columns and EXACTLY 6 rows of square tiles (48 different squares total). Overall LANDSCAPE 4:3 aspect ratio. Every row spans entire width with EIGHT equally sized tiles. No gutters, no frames, no text or numerals. This is a 16-bit JRPG elemental card game, vibrant professional hand-crafted pixel art with visible square pixels, bold silhouette, strong dark outlines, big readable heads and dramatic magical light. Each tile is a distinct full bleed illustration. Portraits should be closeups with face centered, fully clothed mythological fantasy characters, no nudity. No pixel art crossing tile boundaries. Each list below gives 8 subjects, exactly one per tile in order left to right.
+Rows 1-4 palette and power: turquoise gold and amber clocks.
+Row 1: clockwork hummingbird, living hourglass, watchman with crossbow, armored pendulum knight, young fate spinning golden thread, fate holding measuring rod, elder fate with shears, bearded time titan.
+Row 2: tiny clock mouse, hourglass lemur, winged courier, golden armored jailer, winged youth with forelock, two-faced Roman god, rune weaving woman, old god in star cloak.
+Row 3: tiny sand elemental, clock guard owl, hourglass archer, relic golem, Greek oracle, blind old seer, serpent swallowing tail, god of eternity surrounded by waves and gears.
+Row 4 spell icons and lands: golden clock hand spear, broken clock, shield of time, green elixir, sandstorm, blue time portal, clock tower, ruins with an hourglass.
+Rows 5 and 6 change to cobalt ocean.
+Row 5: moon fish, triton merman, freshwater nymph, horse fish, sea queen, three-headed sea hydra, sea witch with tentacles, Poseidon with trident.
+Row 6 spell icons and lands: water jet, water bomb, shining trident, healing shell, tidal wave, whirlpool, ocean palace, sea cavern.
+Remember 8 columns, 6 equal rows. No black margins, no lettering.
+
+light.png
+Create a single sprite atlas, a perfectly regular edge-to-edge rectangular grid of EXACTLY 8 columns and EXACTLY 6 rows of square tiles (48 different squares total). Overall LANDSCAPE 4:3 aspect ratio. Every row spans entire width with EIGHT equally sized tiles. No gutters, no frames, no text or numerals. This is a 16-bit JRPG elemental card game, vibrant professional hand-crafted pixel art with visible square pixels, bold silhouette, strong dark outlines, big readable heads and dramatic magical light. Each tile is a distinct full bleed illustration. Portraits should be closeups with face centered, fully clothed mythological fantasy characters, no nudity. No pixel art crossing tile boundaries. Each list below gives 8 subjects, exactly one per tile in order left to right.
+Rows 1-4 palette and power: radiant solar ivory and gold.
+Row 1: tiny light wisp, golden squire, sun archer woman, knight shield, dawn goddess, falcon-headed sky god, Japanese sun goddess red disc, Egyptian sun god with sun crown.
+Row 2: glowing firefly, white ibis, hooded bowman, golden griffin, rainbow goddess, young Greek sun god, Norse guardian blowing horn, sun charioteer.
+Row 3: white hare, lioness of light, blind prophet, guardian with golden tower shield, radiant Norse prince, Celtic spear hero, Athena with owl helmet, earth and light harvest queen with wheat.
+Row 4 spell icons and lands: light ray, solar burst, radiant sword, luminous chalice, sun shower, halo vortex, sun temple, chapel at sunrise.
+Rows 5 and 6 change to green foliage and stone.
+Row 5: moss sprite, wild boar, woodland huntress, tree giant, satyr playing pipes, gorgon with green snake hair, titan carrying globe, earth mother crowned in leaves.
+Row 6 spell icons and lands: thorn spear, rock crash, leaf shield, healing herb, landslide, cyclone of leaves, forest altar, stone ring.
+Remember 8 columns, 6 equal rows. No black margins, no lettering.
+
+shadow.png
+Create a single sprite atlas, a perfectly regular edge-to-edge rectangular grid of EXACTLY 8 columns and EXACTLY 6 rows of square tiles (48 different squares total). Overall LANDSCAPE 4:3 aspect ratio. Every row spans entire width with EIGHT equally sized tiles. No gutters, no frames, no text or numerals. This is a 16-bit JRPG elemental card game, vibrant professional hand-crafted pixel art with visible square pixels, bold silhouette, strong dark outlines, big readable heads and dramatic magical light. Each tile is a distinct full bleed illustration. Portraits should be closeups with face centered, fully clothed mythological fantasy characters, no nudity. No pixel art crossing tile boundaries. Each list below gives 8 subjects, exactly one per tile in order left to right.
+Rows 1-4 palette and power: violet haunted darkness.
+Row 1: tiny ghost, dark jackal, purple spectral archer, hooded executioner, witch goddess with crescent, Egyptian jackal-headed god, half skull Norse queen, Greek underworld king with bident.
+Row 2: bat, haunting mask, purple sorceress, black hellhound, flower crowned underworld queen, hooded ferryman, black winged death spirit, starry goddess of night.
+Row 3: raven, friendly purple ghost, witch with hat, black spectral knight, primordial shadow man, Celtic warrior with ravens, huge dark wolf, wind shadow valkyrie.
+Row 4 spell icons and lands: shadow dagger, dark orb, black sword, glowing purple cauldron, rain of skulls, black vortex, haunted graveyard, dark castle.
+Rows 5 and 6 change to lilac mint clouds.
+Row 5: robin, hawk, wind nymph, winged armored warrior, youth blowing wind, messenger with winged helmet, golden eagle humanoid, bearded lord of winds.
+Row 6 spell icons and lands: wind blade, gust impact, winged spear, white plume, tornado, hurricane, cliff windmill, floating sanctuary.
+Remember 8 columns, 6 equal rows. No black margins, no lettering.
+
+lightning.png
+Create a single sprite atlas, a perfectly regular edge-to-edge rectangular grid of EXACTLY 8 columns and EXACTLY 6 rows of square tiles (48 different squares total). Overall LANDSCAPE 4:3 aspect ratio. Every row spans entire width with EIGHT equally sized tiles. No gutters, no frames, no text or numerals. This is a 16-bit JRPG elemental card game, vibrant professional hand-crafted pixel art with visible square pixels, bold silhouette, strong dark outlines, big readable heads and dramatic magical light. Each tile is a distinct full bleed illustration. Portraits should be closeups with face centered, fully clothed mythological fantasy characters, no nudity. No pixel art crossing tile boundaries. Each list below gives 8 subjects, exactly one per tile in order left to right.
+Rows 1-4 palette and power: electric yellow and deep electric blue.
+Row 1: spark cat, electric beetle, lightning sniper, armored lightning knight, dark skinned storm goddess with red head wrap, Japanese thunder deity and drums, red bearded hammer god, Greek lightning god white beard.
+Row 2: tiny electric squirrel, electric falcon, blue archer, yellow horned bison, lightning nymph, Slavic axe thunder god, thunder warrior with vajra, Celtic god with wheel.
+Row 3: storm cloud creature, electric manta ray, fast lightning runner, massive storm golem, lightning priestess, African thunder king with double axe, lightning dragon, ice lightning huntress.
+Row 4 spell icons and lands: forked bolt, electric blast, thunder hammer, charged vial, thunderstorm, plasma swirl, storm spire, thunder mountain.
+Rows 5 and 6 change to snow and pale cyan ice.
+Row 5: snow kitten, penguin, hooded hunter, walrus, Japanese snow spirit, Norse winter archer, ice giant, primordial frost giant with snowy beard.
+Row 6 spell icons and lands: ice dagger, shattering ice, frozen axe, ice chalice, avalanche, snow vortex, glacier gate, frozen forest.
+Remember 8 columns, 6 equal rows. No black margins, no lettering.
+
+cosmos.png
+Create a single sprite atlas, a perfectly regular edge-to-edge rectangular grid of EXACTLY 8 columns and EXACTLY 6 rows of square tiles (48 different squares total). Overall LANDSCAPE 4:3 aspect ratio. Every row spans entire width with EIGHT equally sized tiles. No gutters, no frames, no text or numerals. This is a 16-bit JRPG elemental card game, vibrant professional hand-crafted pixel art with visible square pixels, bold silhouette, strong dark outlines, big readable heads and dramatic magical light. Each tile is a distinct full bleed illustration. Portraits should be closeups with face centered, fully clothed mythological fantasy characters, no nudity. No pixel art crossing tile boundaries. Each list below gives 8 subjects, exactly one per tile in order left to right.
+Rows 1-4 palette and power: navy space, magenta and teal nebula.
+Row 1: comet spirit, cute living moon, cosmic archer, female moon knight, Greek moon goddess, hunter with constellation bow, Egyptian starry sky goddess, cosmic sky father.
+Row 2: tiny star, rabbit on moon, wizard in pointed hat, constellation bear, princess of stars, Greek hero with winged sandals, centaur archer, starry void creature.
+Row 3: meteor crab, moon wolf, nebula witch, moon titan, goddess of falling stars, hero wearing lion skin, flying white horse among stars, cosmic magma dragon giant.
+Row 4 spell icons and lands: shooting star, exploding planet, constellation shield, vial of stars, meteor shower, spiral galaxy, observatory, planetary rings.
+Rows 5 and 6 change to volcanic orange and black.
+Row 5: lava imp, molten armadillo, lava archer, obsidian gargoyle, Polynesian volcano goddess, one eyed giant, serpent woman, mountain goddess erupting in lava.
+Row 6 spell icons and lands: molten dart, volcanic burst, obsidian shield, orange potion, magma flood, volcanic whirlwind, volcano crater, basalt bridge.
+Remember 8 columns, 6 equal rows. No black margins, no lettering.
+
+newIsles.png
+Game sprite sheet. EXACTLY 6 separate isolated floating rock islands on a truly transparent background, organized in a neat grid of THREE columns and TWO rows. Landscape 3:2 format. Each sprite fits entirely inside its own square with breathing room for cutting, complete tapered rocky bottoms. Radiant 16-bit fantasy pixel art in slightly top-down 3/4 view with visible pixel clusters and beautiful magical lighting. Top left: cyan neon futuristic tech metropolis with giant brass gears and glowing circuitry. Top middle: ornate brass clocktower with glowing giant teal clock face and hourglass in a sandy garden. Top right: temple of the sun with golden domes and luminous white angel wings. Bottom left: eerie purple gothic necropolis with crooked spires, lavender mist, spectral ghosts. Bottom middle: deep blue thunder mountain crowned with golden lightning bolts and a Norse hall. Bottom right: magenta cosmic observatory with a ringed violet planet and telescope. No captions, no letters or UI. Transparent gaps.
+
+newPacks.png
+A single 3 column by 2 row grid of 6 unique vertical foil booster pack fantasy illustrations, square total canvas. Three equal tall rectangles across and two rows down. Pixel art 16-bit RPG, vivid jewel colors, dramatic light, bold readable detailed fantasy portraits centered, full bleed edge to edge, no borders, zero typography NO words no logos. Upper left: cyan neon and brass mechanical dragon. Upper middle: time god with long white beard and giant glowing gold clock. Upper right: radiant white and gold winged falcon in sun. Lower left: purple black jackal god with glowing violet eyes. Lower middle: white bearded god with bright yellow lightning in blue storm. Lower right: white winged horse in magenta nebula against Saturn. Keep subjects centered in their rectangle.
+
+newRealms.png
+A single square pixel-art atlas of EXACTLY SIX horizontal panoramic fantasy landscapes stacked vertically. All six strips have equal height, run from left to right edge, cut with straight edges no gutters. Each landscape is ultra wide 6:1 with landmarks on the left and right thirds, distinguishable hero colors and deep indigo shadows. Spectacular hand-pixelled 16 bit retro console RPG backgrounds with tiny glowing pixels. No text, people, symbols, margins or UI. From top to bottom, one landscape per strip. 1 cyan neon futuristic science-fiction megacity, giant gears. 2 amber desert with a colossal clock tower and golden hourglasses. 3 golden sun temple with white ivory pillars at sunrise. 4 deep purple haunted gothic graveyard, spiky castles and spectral lanterns. 5 cobalt blue stormy mountain peaks and bright golden lightning strikes. 6 deep outer space with violet and pink nebulae, ringed planet, and telescope observatory.

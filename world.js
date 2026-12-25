@@ -3,39 +3,49 @@ function counter(i){return schools.find(e=>advantage(e,{el:schools[i]}))}
 const coordinates=[[17,71],[18,25],[50,30],[49,77],[82,70],[81,23]];
 function campaign(){
  const path='M170 710 C30 560 60 350 180 250 S420 65 500 300 S330 750 490 770 S750 880 820 700 S990 360 810 230';
- const islands=regions.map((n,i)=>{
-   const el=schools[i],locked=i>save.won,done=i<save.won,[x,y]=coordinates[i];
-   const dur=[5200,6800,5900,7100,6300,5700][i];
+ const chapter=region>=6?1:0,offset=chapter*6;
+ const islands=regions.slice(offset,offset+6).map((n,slot)=>{
+   const i=offset+slot;
+   const el=schools[i],locked=i>save.won,done=i<save.won,[x,y]=coordinates[slot];
+   const dur=[5200,6800,5900,7100,6300,5700][slot];
    const style='left:'+x+'%;top:'+y+'%;--el:'+colors[el]+';--island:var(--isle'+i+');--period:'+dur+'ms;--phase:-'+((Date.now()+i*1331)%dur)+'ms';
    const tag='<span class="islandTag">'+icon(locked?'lock':done?'tick':el,17)+n+'</span>';
    return '<div class="anchor" style="'+style+'">'+btn('<span class="terrainArt"></span>'+tag,'choose('+i+')','island '+(locked?'sealed':''),'aria-pressed="'+(region===i)+'" aria-label="'+n+(locked?', bloqueada':done?', concluída':'')+'"')+'</div>'
  }).join('');
  const chart='<div class="archipelago"><svg class="trail" viewBox="0 0 1000 1000" preserveAspectRatio="none" aria-hidden="true"><path d="'+path+'" vector-effect="non-scaling-stroke"/></svg>'+islands+
    Array.from({length:36},(_,i)=>'<i class="spark" style="left:'+((i*47)%99)+'%;top:'+((i*21.7)%97)+'%;animation-delay:-'+(i*.352)+'s"></i>').join('')+'</div>';
- const progress=regions.map((n,i)=>'<i class="'+(i<save.won?'done':'')+'"></i>').join('');
- return '<main class="map atlas">'+chart+'<aside class="chapter"><div class="eyebrow gold">Campanha <i class="ruler"></i></div><h1>'+pixel('Ilhas Partidas',25)+'</h1><div class="progress">'+progress+'<span>'+save.won+'/'+regions.length+' regiões</span></div><div id="mission">'+regionBox()+'</div></aside>'+
- btn('<span>Crítico +2</span>'+[1,0,2,3,1].map(e=>icon(e,18)).join('<b>›</b>')+'<b>+</b>'+icon(5,18)+icon(6,18),'guide()','legend','title="Ver vantagens elementais"')+'</main>'
+ const progress=regions.slice(offset,offset+6).map((n,i)=>'<i class="'+(i+offset<save.won?'done':'')+'"></i>').join('');
+ return '<main class="map atlas act'+chapter+'">'+atlasTabs(chapter)+chart+'<aside class="chapter"><div class="eyebrow gold">Campanha <i class="ruler"></i></div><h1>'+pixel(chapter?'Rota dos Mitos':'Ilhas Partidas',24)+'</h1><div class="progress">'+progress+'<span>'+Math.max(0,Math.min(6,save.won-offset))+'/6 regiões</span></div><div id="mission">'+regionBox()+'</div></aside>'+
+ atlasFooter(chapter)+'</main>'
 }
 function choose(i){
+ if(i<0||i>=regions.length)return;
+ const oldChapter=region>=6;
  tone();region=i;
+ if(oldChapter!==(region>=6)){render();return}
  // Mantenha o céu e as ilhas em movimento durante a troca de missão.
- app.querySelectorAll('.island').forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
- $('#mission').innerHTML=regionBox()
+ app.querySelectorAll('.island').forEach((b,j)=>b.setAttribute('aria-pressed',i===j+(i>=6?6:0)));
+ $('#mission').innerHTML=regionBox();
+ const tab=app.querySelector?.('.atlasTabs [aria-pressed=true]');
+ if(tab)tab.setAttribute('onclick','choose('+i+')')
 }
 
 const packs=['Fogo','Água','Terra','Vento','Confluência','Gelo','Magma'];
 const themes=['Asas solares','Maré da lua','Guardiões do vale','Ventos do alto','Encontro dos astros','Aurora polar','Coração da forja'];
-const packText=['Ataques rápidos e dano direto.','Cura e controle das marcas de Umidade.','Defesa e crescimento na linha de frente.','Mobilidade e ataques de longo alcance.','Terrenos, cartas neutras e as seis híbridas.','Espalhe Geada e recupere a vida das suas unidades.','Aplique Lava e pressione adversários feridos.'];
+const packText=['Ataques rápidos e dano direto.','Cura e controle das marcas de Umidade.','Defesa e crescimento na linha de frente.','Mobilidade e ataques de longo alcance.','Terrenos, cartas neutras e as doze híbridas.','Espalhe Geada e recupere a vida das suas unidades.','Aplique Lava e pressione adversários feridos.'];
+packs.push(...elements.slice(7));
+themes.push('Engrenagens','Fios do destino','Coroa solar','Reino dos mortos','Olimpo','Mar de estrelas');
+packText.push('Monte uma linha de defesa com barreiras de metal.','Reserve energia e recupere unidades do descarte.','Remova marcas e restaure a vida da sua equipe.','Drene a vida rival e use o poder do descarte.','Marque inimigos com Carga e encadeie descargas.','Combine elementos e alterne poderes a cada rodada.');
 let packIndex=0;
 function packPool(i){
  return cards.filter(c=>i===4?(c.type==='Terreno'||c.el===4||c.fusion):((c.el===i&&c.alt==null)||c.origin===i))
 }
 function selectPack(i){packIndex=i;render();app.querySelector?.('.shelf [aria-pressed=true]')?.focus({preventScroll:true})}
 function wrapper(i){
- return '<span aria-hidden="true" class="wrapper" style="--ink:'+colors[i]+';--cover:'+(i%4*100/3)+'% '+(i>=4?100:0)+'%"><span class="seal top"></span><span class="print"><span class="stamp">'+pixel('Lumera',21)+'</span><span class="edition"><i>'+icon(i,22)+'</i><b>'+packs[i]+'</b><small>5 CARTAS</small></span></span><span class="seal bottom"></span></span>'
+ return '<span aria-hidden="true" class="wrapper" style="--ink:'+colors[i]+';'+(i>=7?'--covers:var(--mythPacks);--layout:300% 200%;--cover:'+((i-7)%3*50)+'% '+(i>=10?100:0):'--cover:'+(i%4*100/3)+'% '+(i>=4?100:0))+'%"><span class="seal top"></span><span class="print"><span class="stamp">'+pixel('Lumera',21)+'</span><span class="edition"><i>'+icon(i,22)+'</i><b>'+packs[i]+'</b><small>5 CARTAS</small></span></span><span class="seal bottom"></span></span>'
 }
 function shop(){
- const i=packIndex,prev=(i+6)%7,next=(i+1)%7,pool=packPool(i),known=pool.filter(c=>save.owned[c.id]).length;
+ const i=packIndex,prev=(i+packs.length-1)%packs.length,next=(i+1)%packs.length,pool=packPool(i),known=pool.filter(c=>save.owned[c.id]).length;
  const pick=(e,cls)=>btn(wrapper(e),'selectPack('+e+')','sample '+cls,'aria-label="Pacote de '+packs[e]+'"');
  const tabs=packs.map((s,e)=>btn(icon(e,20)+'<span>'+s+'</span>','selectPack('+e+')','','aria-label="'+s+'" aria-pressed="'+(i===e)+'" style="--ink:'+colors[e]+'"')).join('');
  return '<section class="bazaar" style="--ink:'+colors[i]+'"><div class="eyebrow gold">Loja de pacotes <i class="ruler"></i></div><div class="shelf">'+tabs+'</div>'+

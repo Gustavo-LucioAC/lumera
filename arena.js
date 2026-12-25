@@ -1,7 +1,7 @@
 // A cena é sempre derivada do terreno em jogo, inclusive na primeira rodada do chefe.
 function scene(side,id){
  const picture=id==null?'--sky':'--realm'+id;
- return '<div class="panorama" aria-hidden="true" style="background-image:var('+picture+')"></div>'
+ return '<div class="panorama '+(id>=88?'era'+cards[id].row+cards[id].slot:'')+' " aria-hidden="true" style="background-image:var('+picture+')"></div>'
 }
 function socket(front,place){
  const sign=place?'<path fill="currentColor" d="M10 5h4v5h5v4h-5v5h-4v-5H5v-4h5z"/>':

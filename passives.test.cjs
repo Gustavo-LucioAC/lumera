@@ -1,5 +1,5 @@
 'use strict';
-const {match,starter,cards}=require('./engine.js');
+const {match,starter,cards,base}=require('./engine.js');
 const assert=require('node:assert/strict'),eq=assert.equal;
 let g,a,b;
 function reset(){
@@ -113,13 +113,13 @@ const testCases=[
  ()=>eq(shoot(86,56,{hp:14}).extra,1),
  ()=>{a.land=87;for(let j=0;j<2;j++){unit(b,56,j,{mark:3});play(84,j)}eq(b.hp,29)}
 ];
-eq(testCases.length,88);eq(new Set(cards.map(c=>c.passive)).size,88);
+eq(testCases.length,88);eq(new Set(cards.map(c=>c.passive)).size,376);
 testCases.forEach((test,i)=>{try{reset();test()}catch(err){console.error(i,cards[i].name);throw err}});
 for(const c of cards.filter(c=>c.fusion)){
   reset();a.hand=[c.id];assert(!g.play(0,0));eq(a.mana,10);
-  a.land=48+c.el;const u=play(c.id,3);assert(!u.dual);assert(!u.ready||c.id===63);
-  unit(a,c.alt*8);assert(!u.dual);
-  reset();a.land=48+c.alt;unit(a,c.el*8);let x=play(c.id,1);assert(x.dual);a.land=null;a.field[0]=null;assert(x.dual)
+  a.land=base(c.el)[9];const u=play(c.id,3);assert(!u.dual);assert(!u.ready||c.id===63);
+  unit(a,base(c.alt)[0]);assert(!u.dual);
+  reset();a.land=base(c.alt)[9];unit(a,base(c.el)[0]);let x=play(c.id,1);assert(x.dual);a.land=null;a.field[0]=null;assert(x.dual)
 }
 reset();a.hp=1;unit(b,0);unit(a,56);g.attack(0,0);assert(g.state.over);eq(g.state.win,1);
 console.log('88 passivas, requisitos das híbridas, Confluência e dano letal OK');

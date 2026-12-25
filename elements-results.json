@@ -2,85 +2,169 @@
   {
     "mode": "Blitz",
     "deck": "Fogo",
-    "games": 600,
-    "wins": 332,
-    "rounds": 5053
+    "games": 1200,
+    "wins": 613,
+    "rounds": 10231
   },
   {
     "mode": "Blitz",
     "deck": "Água",
-    "games": 600,
-    "wins": 276,
-    "rounds": 5297
+    "games": 1200,
+    "wins": 536,
+    "rounds": 10749
   },
   {
     "mode": "Blitz",
     "deck": "Terra",
-    "games": 600,
-    "wins": 302,
-    "rounds": 5253
+    "games": 1200,
+    "wins": 581,
+    "rounds": 10637
   },
   {
     "mode": "Blitz",
     "deck": "Vento",
-    "games": 600,
-    "wins": 253,
-    "rounds": 5086
+    "games": 1200,
+    "wins": 514,
+    "rounds": 10186
   },
   {
     "mode": "Blitz",
     "deck": "Gelo",
-    "games": 600,
-    "wins": 337,
-    "rounds": 5399
+    "games": 1200,
+    "wins": 642,
+    "rounds": 10817
   },
   {
     "mode": "Blitz",
     "deck": "Magma",
-    "games": 600,
-    "wins": 299,
-    "rounds": 5120
+    "games": 1200,
+    "wins": 572,
+    "rounds": 10189
+  },
+  {
+    "mode": "Blitz",
+    "deck": "Tecnologia",
+    "games": 1200,
+    "wins": 607,
+    "rounds": 10661
+  },
+  {
+    "mode": "Blitz",
+    "deck": "Tempo",
+    "games": 1200,
+    "wins": 573,
+    "rounds": 10836
+  },
+  {
+    "mode": "Blitz",
+    "deck": "Luz",
+    "games": 1200,
+    "wins": 628,
+    "rounds": 10575
+  },
+  {
+    "mode": "Blitz",
+    "deck": "Sombra",
+    "games": 1200,
+    "wins": 627,
+    "rounds": 10174
+  },
+  {
+    "mode": "Blitz",
+    "deck": "Raio",
+    "games": 1200,
+    "wins": 646,
+    "rounds": 10126
+  },
+  {
+    "mode": "Blitz",
+    "deck": "Cosmos",
+    "games": 1200,
+    "wins": 641,
+    "rounds": 10363
   },
   {
     "mode": "Padrão",
     "deck": "Fogo",
-    "games": 600,
-    "wins": 341,
-    "rounds": 6065
+    "games": 1200,
+    "wins": 628,
+    "rounds": 12163
   },
   {
     "mode": "Padrão",
     "deck": "Água",
-    "games": 600,
-    "wins": 295,
-    "rounds": 6204
+    "games": 1200,
+    "wins": 566,
+    "rounds": 12505
   },
   {
     "mode": "Padrão",
     "deck": "Terra",
-    "games": 600,
-    "wins": 327,
-    "rounds": 6309
+    "games": 1200,
+    "wins": 623,
+    "rounds": 12579
   },
   {
     "mode": "Padrão",
     "deck": "Vento",
-    "games": 600,
-    "wins": 288,
-    "rounds": 5953
+    "games": 1200,
+    "wins": 570,
+    "rounds": 12030
   },
   {
     "mode": "Padrão",
     "deck": "Gelo",
-    "games": 600,
-    "wins": 312,
-    "rounds": 6408
+    "games": 1200,
+    "wins": 594,
+    "rounds": 12802
   },
   {
     "mode": "Padrão",
     "deck": "Magma",
-    "games": 600,
-    "wins": 282,
-    "rounds": 6054
+    "games": 1200,
+    "wins": 541,
+    "rounds": 12107
+  },
+  {
+    "mode": "Padrão",
+    "deck": "Tecnologia",
+    "games": 1200,
+    "wins": 627,
+    "rounds": 12705
+  },
+  {
+    "mode": "Padrão",
+    "deck": "Tempo",
+    "games": 1200,
+    "wins": 614,
+    "rounds": 12839
+  },
+  {
+    "mode": "Padrão",
+    "deck": "Luz",
+    "games": 1200,
+    "wins": 623,
+    "rounds": 12274
+  },
+  {
+    "mode": "Padrão",
+    "deck": "Sombra",
+    "games": 1200,
+    "wins": 624,
+    "rounds": 12327
+  },
+  {
+    "mode": "Padrão",
+    "deck": "Raio",
+    "games": 1200,
+    "wins": 600,
+    "rounds": 12073
+  },
+  {
+    "mode": "Padrão",
+    "deck": "Cosmos",
+    "games": 1200,
+    "wins": 658,
+    "rounds": 12336
   }
 ]

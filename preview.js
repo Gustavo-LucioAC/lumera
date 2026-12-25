@@ -2,11 +2,16 @@
 let practiceId=null;
 function trainingDeck(id,m){
   const c=cards[id];
-  return Array.from({length:m+2},()=>[id,c.el*8,c.alt*8,48+c.el,48+c.alt,c.el*8+1,c.alt*8+2,32+4*c.alt,c.el*8+3,c.alt*8+5]).flat()
+  if(!c.fusion){
+    const pool=base(c.el===4?0:c.el);
+    const picked=[id,...[...pool.slice(0,2),pool[9],...pool.slice(2,9)].filter(n=>n!==id)].slice(0,10);
+    return Array.from({length:m+2},()=>picked).flat()
+  }
+  return Array.from({length:m+2},()=>[id,base(c.el)[0],base(c.alt)[0],base(c.el)[9],base(c.alt)[9],base(c.el)[1],base(c.alt)[2],base(c.alt)[8],base(c.el)[3],base(c.alt)[5]]).flat()
 }
 function prepareTraining(pl,id){
   const c=cards[id],pool=pl.hand.concat(pl.deck);
-  const fixed=[id,c.el*8,48+c.alt];
+  const fixed=c.fusion?[id,base(c.el)[0],base(c.alt)[9]]:trainingDeck(id,0).slice(0,3);
   for(const key of fixed)pool.splice(pool.indexOf(key),1);
   pl.hand=fixed.concat(pool.splice(0,2));pl.deck=pool
 }
@@ -17,8 +22,13 @@ function trainingMenu(){
 }
 function previewTraining(id){
   const c=cards[id];
+  if(!c.fusion){
+    modal('<div class="eyebrow gold">Treino • '+modes[save.m].name+'</div><h2>'+c.name+'</h2>'+passiveBox(c)+
+     '<p>Você começa com esta carta na mão e um deck temporário de '+elements[c.el===4?0:c.el]+'. Treine contra '+bosses[rival].split(',')[0]+' sem gastar moedas nem alterar a coleção.</p>'+btn('Começar treino','practice('+id+')','cta'),'manual');
+    return
+  }
   modal('<div class="eyebrow gold">Treino • '+modes[save.m].name+'</div><h2>'+c.name+'</h2>'+
-    passiveBox(c)+'<p>Comece com '+cards[c.el*8].name+' e '+cards[48+c.alt].name+'. Mantenha os dois em campo e invoque '+c.name+' para ativar a Confluência.</p>'+
+    passiveBox(c)+'<p>Comece com '+cards[base(c.el)[0]].name+' e '+cards[base(c.alt)[9]].name+'. Mantenha os dois em campo e invoque '+c.name+' para ativar a Confluência.</p>'+
     '<p>Você enfrenta '+bosses[rival].split(',')[0]+' com um deck temporário. Sem custo ou recompensa.</p>'+
     btn('Começar treino','practice('+id+')','cta')+btn('Ver outras híbridas','trainingMenu()','secondary'),'manual')
 }

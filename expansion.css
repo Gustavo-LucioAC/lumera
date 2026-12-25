@@ -46,7 +46,7 @@
 .earn{font-weight:bold;color:var(--gold);margin:16px auto 0;display:block}
 .wrapper{position:absolute;inset:0;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:5% 90% 5%;container-type:inline-size;overflow:hidden;background:#100b1e;color:#ffe7a0}
 .seal{display:block;background:repeating-linear-gradient(90deg,#0a0b2877 0 2px,transparent 2px 4px,#ffffff57 4px 5px),linear-gradient(#251f39,var(--ink) 30%,#fff5, var(--ink) 69%,#170a23);border-block:1px solid #fff8}
-.print{position:relative;background:linear-gradient(#090622aa,transparent 27% 59%,#06031ff7 99%),var(--covers) var(--cover)/400% 200%;border-inline:2px solid var(--ink);box-shadow:inset 0 0 0 3px #11081d90,inset 0 0 0 4px #ffdf8375;display:flex;align-items:center;justify-content:space-between;flex-direction:column;padding-block:9% 6%}
+.print{position:relative;background:linear-gradient(#090622aa,transparent 27% 59%,#06031ff7 99%),var(--covers) var(--cover)/var(--layout,400% 200%);border-inline:2px solid var(--ink);box-shadow:inset 0 0 0 3px #11081d90,inset 0 0 0 4px #ffdf8375;display:flex;align-items:center;justify-content:space-between;flex-direction:column;padding-block:9% 6%}
 .stamp .pix{height:9cqw!important;filter:drop-shadow(0 3px #4d203a) drop-shadow(0 1px 4px #08051a)}
 .edition{display:grid;justify-items:center;gap:1.7cqw;width:90%;text-shadow:0 2px 3px #030222;text-align:center}
 .edition i{display:grid;place-items:center;width:14cqw;height:14cqw;background:#171027;transform:rotate(45deg);border:1px solid #ffdc82;box-shadow:0 0 0 1cqw #10091e,0 0 0 1.5cqw var(--ink);margin-bottom:4cqw}

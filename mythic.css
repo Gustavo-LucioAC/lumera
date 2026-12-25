@@ -1,0 +1,93 @@
+/* Os dois mapas usam as mesmas seis coordenadas para manter o tamanho dos botões. */
+.map.atlas{--chartLeft:max(354px,31%);min-height:max(590px,calc(100dvh - var(--nav)))}
+.map.act1{background:linear-gradient(90deg,#08071acd,transparent 55%),linear-gradient(0deg,#090626,#19094344 60%,#090527bb),var(--realm358) center/cover}
+.act1 .archipelago .trail{stroke:#a7f6ff}
+.map.atlas .archipelago{inset:70px 2% 56px var(--chartLeft)}
+.atlasTabs,.atlasFooter{display:flex;align-items:center;justify-content:center;position:absolute;left:var(--chartLeft);right:2%;gap:7px;z-index:3}
+.atlasTabs{top:16px}.atlasFooter{bottom:13px}
+.atlasTabs button,.atlasFooter button{display:flex;align-items:center;justify-content:center;gap:9px;padding:11px 16px;font-size:14px;font-weight:bold;background:linear-gradient(#282141fa,#14122ff5);color:#d3ceee;box-shadow:0 0 0 2px #110c28,0 4px #1009259c;border:1px solid #8979a4}
+.atlasTabs [aria-pressed=true]{background:linear-gradient(#483451,#231a39);border-color:var(--gold);color:var(--gold);box-shadow:0 0 0 2px #170e25,inset 0 -2px var(--gold)}
+.atlasTabs small{font:12px Consolas;color:inherit}
+.atlasFooter button{font-size:13px;padding:8px 13px;color:#ffe8ac}
+.map.atlas .anchor{width:min(28%,max(158px,30dvh))}
+.map.atlas .chapter h1 .pix{max-width:100%}
+.map.atlas .quest .eyebrow{letter-spacing:1.1px}
+.map.atlas .chapter{width:clamp(304px,25vw,392px)}
+.map .progress i{width:27px}
+.routeList{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}
+.routeList button{font-size:14px;gap:6px;padding:10px}
+.routeList button svg:last-child{margin-left:auto}
+.matchups{display:grid;grid-template-columns:1.05fr .85fr 1.7fr;font-size:14px;margin:15px 0}
+.matchups>*{padding:8px 3px;border-bottom:1px solid #4c4464;display:flex;align-items:center;gap:6px}
+.matchups>b{color:var(--gold)}
+.statusBadge{position:absolute;left:1px;top:35%;display:flex;gap:1px;font:bold 12px Consolas;color:#9efaff}
+.statusBadge b{background:#142b4f;border:1px solid #76daff;padding:1px 3px}
+.statusBadge b+b,.statusBadge b[title=Atraso]{color:#ffdb88;border-color:#ffdb88;background:#372246}
+.era37{transform:scaleX(-1);filter:hue-rotate(25deg) brightness(.83)}
+.era56{transform:scaleX(-1);filter:saturate(1.5) brightness(.9)}
+.era57{filter:hue-rotate(-21deg) contrast(1.16)}
+.catalogControls{display:flex;gap:7px;align-items:stretch;flex-wrap:wrap;margin:17px 0 5px}
+.catalogControls select,.catalogControls input{background:#19142fe8;border:1px solid #746592;padding:9px 10px;color:#f9eeff;font:14px 'Trebuchet MS',sans-serif;min-width:0}
+.catalogControls input{flex:1 1 210px}.catalogControls input::placeholder{color:#c4bbd8}
+.catalogControls select{flex:1 1 auto}
+.pager{display:flex;align-items:center;justify-content:flex-end;gap:12px;margin:12px 0 17px;color:var(--gold);font-size:14px}
+.pager small{margin-right:auto}.pager button{font:24px/1 Georgia;min-width:40px;padding:3px}
+.pager button:disabled{opacity:.35}
+.noMatches{padding:26px 0}
+.bazaar .shelf{display:grid;grid-template-columns:repeat(14,1fr);gap:6px;margin:15px auto 24px}
+.bazaar .shelf button{grid-column:span 2;padding:9px 2px;flex-direction:row;font-size:14px;gap:5px}
+.bazaar .shelf button:nth-child(8){grid-column:2/span 2}
+.arena.panel{max-width:780px;padding:24px 30px}
+.arena .rivals{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:16px 0}
+.arena .rival{display:flex;flex-direction:column;align-items:center;justify-content:center;min-width:0;position:relative;gap:3px;padding:5px}
+.arena .rival .art{width:clamp(42px,7vh,72px)}
+.arena .rival b{margin:0;font-size:13px}
+.arena .rival svg{position:absolute;left:4px;top:4px;background:#100e27ce;padding:2px;width:22px;height:22px}
+.arena .rival.on{box-shadow:inset 0 -2px var(--gold)}
+.arena .deckSelect,.arena .cta,.arena .secondary,.arena .trainingBtn{margin-top:11px}
+@media(max-width:1100px){
+ .map.atlas{--chartLeft:332px}
+ .map.atlas .chapter{width:296px}
+ .bazaar .shelf button{font-size:12px}
+ .map.atlas .islandTag{font-size:12px;padding:6px}
+}
+@media(max-width:900px){
+ .map.atlas{padding:10px 0 24px;min-height:calc(100dvh - var(--nav))}
+ .map.atlas.act1{background:linear-gradient(transparent 5%,#100d27 60%),var(--realm358) center top/auto max(520px,85vw) no-repeat,#100d27}
+ .map.atlas .archipelago{inset:auto;margin:5px auto 12px;aspect-ratio:1.56}
+ .map.atlas .anchor{width:26%}
+ .atlasTabs,.atlasFooter{position:relative;inset:auto;width:96%;margin:auto}
+ .atlasTabs button,.atlasFooter button{font-size:13px;padding:9px 12px}
+ .map.atlas .chapter{width:92%;margin:14px auto}
+ .map.atlas .islandTag{font-size:clamp(10px,1.8vw,14px)}
+ .map.atlas .chapter h1{display:none}
+ .map.atlas .chapter>.eyebrow{display:none}
+ .map.atlas .progress{display:none}
+ .bazaar .shelf button{flex-direction:column}
+}
+@media(max-width:650px){
+ .map.atlas .archipelago{aspect-ratio:1.23}
+ .map.atlas .anchor{width:28%}
+ .map.atlas .islandTag{font-size:clamp(9px,2.5vw,12px);padding:5px 4px}
+ .atlasTabs button,.atlasFooter button{font-size:clamp(10px,2.85vw,13px);padding:8px 6px;gap:4px;white-space:nowrap}
+ .atlasTabs small{font-size:10px}.atlasTabs svg,.atlasFooter svg{width:14px}
+ .map.atlas .quest{gap:9px;padding:15px}.quest p{font-size:14px}
+ .map.atlas .quest h2{font-size:24px}
+ .map.atlas .quest .loot{padding:9px 0;gap:6px}
+ .map.atlas .quest .boss .art{width:40px}
+ .arena.panel{padding:19px 12px}.arena .rivals{gap:5px}
+ .arena .rival b{font-size:11px}.arena .rival svg{width:16px;height:16px;left:0;top:0}
+ .matchups{font-size:12px;grid-template-columns:1.15fr .8fr 1.45fr}
+ .routeList button{font-size:11px;padding:8px 3px}
+ .bazaar .shelf{gap:4px}
+ .bazaar .shelf button span{display:none}
+ .catalogControls select{max-width:100%;padding:8px 3px;font-size:13px}
+ .catalogControls input{flex-basis:100%}
+ .catalogControls .secondary{font-size:12px}
+}
+
+
+.weakness{display:flex;align-items:center;gap:5px;margin-left:auto;letter-spacing:0;font-size:11px;color:#ded8ef;background:#17122f;border:1px solid #605579;padding:4px 6px}
+.map.atlas .quest .eyebrow{gap:5px;white-space:nowrap;font-size:12px;letter-spacing:.6px}
+.map.atlas .quest .secondary{font-size:14px}
+@media(max-width:370px){.weakness span{display:none}}
